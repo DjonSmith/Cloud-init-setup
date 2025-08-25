@@ -1,0 +1,7 @@
+# Ignore generated cloud-init ISO
+seed.iso
+
+# Ignore VM images and disks
+images/
+vms/
+
