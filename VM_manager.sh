@@ -129,6 +129,7 @@ destroy_vm() {
   fi
   rm -f "$VMS_DIR/$vm.qcow2"
   echo ">>> VM $vm removed"
+  rm -f "$CLOUD_INIT_DIR/$vm/seed.iso"
 }
 
 list_vms() {
